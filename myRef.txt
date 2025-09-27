@@ -1,0 +1,3 @@
+local mongo port (using external docker image url): mongodb://user:pass@localhost:27017/sleep?authSource=admin
+
+inside docker network url =  mongodb://mongo:27017/sleeper
